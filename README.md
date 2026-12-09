@@ -23,27 +23,23 @@ A modern and responsive **Multi-Select Dropdown** component that allows users to
 
 _Add a screenshot or GIF of your Multi-Select Dropdown design here._
 
-## 🚀 Installation
+🚀 Installation
 
-1. Clone this repository:
+Clone the repository:
 
-   ```bash
- git clone https://github.com/effort19/multi-select-dropdown-design.git
-   ```
+git clone https://github.com/effort19/multi-select-dropdown-design.git
 
-2. Navigate to the project folder:
+Navigate to the project folder:
 
-   ```bash
-   cd your-repository
-   ```
+cd multi-select-dropdown-design
 
-3. Open `index.html` in your browser.
+Open index.html in your browser.
 
-## 💡 Usage
+👨‍💻 Author
 
-Select multiple options from the dropdown menu. Use the search field to quickly find options and remove selected items whenever needed.
+GitHub: @effort19
 
-
+Project: Multi-Select Dropdown Design
 ---
 
 Effortzy
