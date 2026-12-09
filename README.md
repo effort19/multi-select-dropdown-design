@@ -43,10 +43,7 @@ _Add a screenshot or GIF of your Multi-Select Dropdown design here._
 
 Select multiple options from the dropdown menu. Use the search field to quickly find options and remove selected items whenever needed.
 
-## 📄 License
-
-This project is open-source and available for personal and educational use.
 
 ---
 
-**Developed with ❤️ by [Your Name]**
+Effortzy
