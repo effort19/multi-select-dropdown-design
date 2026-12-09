@@ -21,8 +21,9 @@ A modern and responsive **Multi-Select Dropdown** component that allows users to
 
 ## 📸 Preview
 
-<img width="100" height="800" alt="12" src="https://github.com/user-attachments/assets/6daec9a7-1b67-49c6-ac36-832769d64fe1" />
-<img width="1000" height="800" alt="11" src="https://github.com/user-attachments/assets/24a772a7-63c7-4f02-82b1-e72ac9a770a1" />
+<img width="767" height="441" alt="12" src="https://github.com/user-attachments/assets/848075bf-551d-4b40-8803-fcca1c5f540c" />
+<img width="806" height="639" alt="11" src="https://github.com/user-attachments/assets/d6183c72-c3c8-4c88-88dd-d08c497db98f" />
+
 
 
 🚀 Installation
