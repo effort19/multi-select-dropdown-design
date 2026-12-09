@@ -28,7 +28,7 @@ _Add a screenshot or GIF of your Multi-Select Dropdown design here._
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/your-username/your-repository.git
+ git clone https://github.com/effort19/multi-select-dropdown-design.git
    ```
 
 2. Navigate to the project folder:
